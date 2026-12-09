@@ -29,7 +29,7 @@
 	},
 	"BHM": {
 		"name": "Bohemia",
- 		"status": "required"
+ 		"status": "ftz"
 	},
 	"GCV": {
 		"name": "Cat Kingdom",
